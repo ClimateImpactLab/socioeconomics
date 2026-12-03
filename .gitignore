@@ -14,13 +14,12 @@ __pycache__/
 # --- Jupyter ---
 .ipynb_checkpoints/
 
-# --- renv: keep renv.lock + activate script; ignore the local library ---
-renv/library/
-renv/local/
-renv/cellar/
-renv/staging/
-renv/sandbox/
-renv/python/
+# --- renv: the macOS lock is env/renv-osx-arm64.lock. renv::activate() writes
+# .Rprofile and renv/ into the clone; committed, they would make every R
+# session in the repository, the Linux container included, load the macOS
+# R 4.2.2 library.
+.Rprofile
+renv/
 
 # --- targets pipeline stores (one per track) ---
 _targets/

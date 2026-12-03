@@ -10,3 +10,7 @@ rlibs/
 .RData
 __pycache__/
 .ipynb_checkpoints/
+# renv::activate() on macOS writes these into the clone. Copied into the image,
+# .Rprofile would make R load the macOS R 4.2.2 library.
+.Rprofile
+renv/
